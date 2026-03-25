@@ -1,0 +1,33 @@
+// Variável global
+var nomeSistema = "Sistema de Exemplo"
+
+// Constante
+const versao = "1.0.0"
+
+// Função 1: exibe informações do sistema
+function mostrarInfo() {
+    console.log("Nome do sistema:", nomeSistema)
+    console.log("Versão:", versao)
+}
+
+// Função 2: calcula soma
+function somar(a, b) {
+    let resultado = a + b; // variável local
+    console.log("Resultado da soma:", resultado)
+    return resultado
+}
+
+// Função 3: saudação personalizada
+function saudacao(usuario) {
+    let mensagem = "Olá, " + usuario + "!"; // variável local
+    console.log(mensagem)
+}
+
+// Execução do sistema
+console.log("Iniciando sistema...\n")
+
+mostrarInfo()
+somar(5, 3)
+saudacao("João")
+
+console.log("\nSistema finalizado.")
